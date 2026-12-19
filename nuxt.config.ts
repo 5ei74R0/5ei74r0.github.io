@@ -20,7 +20,7 @@ const copyrightYear = new Intl.DateTimeFormat('en-US', {
 export default {
   ssr: false,
   app: {
-    baseURL: '/5ei74R0.io/',
+    baseURL: '/',
     head: {
       title: 'Seitaro OTSUKI | 5ei74R0.io',
       meta: [
@@ -34,7 +34,7 @@ export default {
         { name: 'theme-color', content: '#2e3440' },
       ],
       link: [
-        { rel: "icon", type: "image/x-icon", href: "/5ei74R0.io/favicon.ico" },
+        { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
       ],
     },
   },

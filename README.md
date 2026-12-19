@@ -14,7 +14,8 @@ pnpm dev
 
 ## GitHub Pages
 
-This repository is configured for project-page hosting at `/5ei74R0.io/`.
+GitHub Pages serves `main` from `/docs` at https://5ei74r0.github.io/.
+The redirect in `public/5ei74R0.io/index.html` preserves links to the previous site.
 Run the static generation command before publishing:
 
 ```bash

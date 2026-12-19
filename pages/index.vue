@@ -19,7 +19,7 @@ import NavBarDummy from '~/components/dummy/NavBarDummy.vue';
     <section class="relative isolate overflow-hidden">
       <SmartAnchor id="about" />
       <div
-        class="absolute inset-0 bg-[url('/5ei74R0.io/images/bg-waterfall4.png')] bg-cover bg-center opacity-20 min-[520px]:bg-fixed dark:bg-[url('/5ei74R0.io/images/bg-waterfall4-dark.png')] dark:opacity-10"
+        class="absolute inset-0 bg-[url('/images/bg-waterfall4.png')] bg-cover bg-center opacity-20 min-[520px]:bg-fixed dark:bg-[url('/images/bg-waterfall4-dark.png')] dark:opacity-10"
         aria-hidden="true"></div>
       <div class="hero-background-membrane pointer-events-none absolute inset-0" aria-hidden="true"></div>
 
@@ -67,7 +67,7 @@ import NavBarDummy from '~/components/dummy/NavBarDummy.vue';
                 </div>
                 <div class="border-t border-nord-night-0/20 pt-3 dark:border-nord-snow-2/20">
                   <dt class="text-nord-night-2 dark:text-nord-snow-0">Google Scholar</dt>
-                  <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">50 citations</dd>
+                  <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">65 citations (Dec 2026)</dd>
                 </div>
               </dl>
 

@@ -8,7 +8,7 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
 
 <template>
   <FixedBackGroundSection
-    bg-image-string="bg-[url('/5ei74R0.io/images/bg-sketch2.png')]"
+    bg-image-string="bg-[url('/images/bg-sketch2.png')]"
     overlay-class="bg-nord-snow-1/95 dark:bg-nord-night-1/95">
     <div
       class="mx-auto flex w-full max-w-screen-xl flex-grow flex-col items-center self-center text-nord-night-1 dark:text-nord-snow-1">
@@ -21,7 +21,7 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
 
         <div class="flex justify-center">
           <FlexPhotoCard
-            img-src="/5ei74R0.io/images/anonymask-demo3.png"
+            img-src="/images/anonymask-demo3.png"
             link-address="https://github.com/5ei74R0/Anonymask/tree/main">
             <div class="flex flex-col justify-between p-5 leading-normal md:p-6">
               <div>

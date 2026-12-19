@@ -7,7 +7,7 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
 
 <template>
   <FixedBackGroundSection
-    bg-image-string="bg-[url('/5ei74R0.io/images/bg-sketch6.png')]"
+    bg-image-string="bg-[url('/images/bg-sketch6.png')]"
     overlay-class="bg-nord-snow-1/95 dark:bg-nord-night-1/95">
     <div class="mx-auto flex min-h-screen w-full max-w-screen-xl flex-grow flex-col items-center self-center text-nord-night-1 dark:text-nord-snow-1">
       <SmartAnchor id="writing" />

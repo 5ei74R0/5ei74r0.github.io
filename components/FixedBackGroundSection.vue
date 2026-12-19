@@ -5,7 +5,7 @@ const props = defineProps({
   bgImageString: {
     type: String,
     required: false,
-    default: "bg-[url('/5ei74R0.io/images/bg-waterfall4.png')]",
+    default: "bg-[url('/images/bg-waterfall4.png')]",
   },
   additionalClasses: {
     type: String,

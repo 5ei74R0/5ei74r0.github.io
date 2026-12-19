@@ -17,7 +17,8 @@ const peerReviewedPublications = [
       { name: 'S. Otsuki', self: true },
       { name: 'K. Sugiura' },
     ],
-    detail: '28th International Conference on Pattern Recognition',
+    detail: '28th International Conference on Pattern Recognition, 409-424',
+    paper: 'https://doi.org/10.1007/978-3-032-31654-7_28',
     link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:Y0pCki6q_DkC',
   },
   {
@@ -34,6 +35,7 @@ const peerReviewedPublications = [
       { name: 'K. Sugiura' },
     ],
     detail: 'Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR Findings)',
+    paper: 'https://arxiv.org/abs/2603.05446',
     link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:Tyk-4Ss8FVUC',
   },
   {
@@ -48,6 +50,7 @@ const peerReviewedPublications = [
       { name: 'K. Sugiura' },
     ],
     detail: 'Proceedings of the AAAI Conference on Artificial Intelligence 40(6), 4708-4716',
+    paper: 'https://doi.org/10.1609/aaai.v40i6.42472',
     link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:zYLM7Y9cAGgC',
   },
   {
@@ -61,7 +64,8 @@ const peerReviewedPublications = [
       { name: 'S. Otsuki', self: true },
       { name: 'K. Sugiura' },
     ],
-    detail: 'Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing',
+    detail: 'Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, 8680-8696',
+    paper: 'https://aclanthology.org/2025.emnlp-main.438/',
     link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:UeHWp8X0CEIC',
   },
   {
@@ -130,30 +134,26 @@ const preprints = [];
 
 <template>
   <FixedBackGroundSection
-    bg-image-string="bg-[url('/5ei74R0.io/images/bg-sketch3.png')]"
+    bg-image-string="bg-[url('/images/bg-sketch3.png')]"
     overlay-class="bg-nord-snow-1/90 dark:bg-nord-night-1/90">
     <div
       class="mx-auto flex w-full max-w-screen-xl flex-grow flex-col items-center self-center text-nord-night-1 dark:text-nord-snow-1">
       <SmartAnchor id="publications-awards" />
       <WriteField additional-classes="mx-auto">
         <SectionTitle title="Publications" link-to-itself="#publications-awards" />
-        <p class="mb-8 max-w-2xl leading-8 text-nord-night-2 dark:text-nord-snow-0">
-          Selected peer-reviewed publications and recent preprints in multimodal learning, vision-language models,
-          caption evaluation, robotics, and model interpretation.
-        </p>
 
-        <dl class="mb-12 grid gap-3 text-sm sm:grid-cols-3">
+        <dl class="mb-12 grid gap-3 text-sm sm:grid-cols-4">
           <div class="border-t border-nord-night-0/20 pt-3 dark:border-nord-snow-2/20">
             <dt class="text-nord-night-2 dark:text-nord-snow-0">Google Scholar</dt>
-            <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">50 citations</dd>
+            <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">65 citations (Dec 2026)</dd>
           </div>
           <div class="border-t border-nord-night-0/20 pt-3 dark:border-nord-snow-2/20">
-            <dt class="text-nord-night-2 dark:text-nord-snow-0">Indexed Works</dt>
-            <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">8 articles</dd>
+            <dt class="text-nord-night-2 dark:text-nord-snow-0">Selected Works</dt>
+            <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">{{ peerReviewedPublications.length }} articles</dd>
           </div>
-          <div class="border-t border-nord-night-0/20 pt-3 dark:border-nord-snow-2/20">
+          <div class="border-t border-nord-night-0/20 pt-3 sm:col-span-2 dark:border-nord-snow-2/20">
             <dt class="text-nord-night-2 dark:text-nord-snow-0">Fields</dt>
-            <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">AI / ML / Robotics</dd>
+            <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">Multimodal Learning / Computer Vision / Robotics / Explainable AI</dd>
           </div>
         </dl>
 
@@ -182,6 +182,9 @@ const preprints = [];
               </p>
               <p class="mt-1 text-sm leading-6 text-nord-night-2 dark:text-nord-snow-0">
                 {{ publication.detail }}
+                <NuxtLink v-if="publication.paper" :to="publication.paper" class="ml-2 underline underline-offset-4">
+                  {{ publication.paper.includes('arxiv.org') ? 'arXiv' : 'Paper' }}
+                </NuxtLink>
               </p>
             </div>
           </article>
