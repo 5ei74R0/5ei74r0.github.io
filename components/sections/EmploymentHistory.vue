@@ -15,8 +15,8 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
       <WriteField additional-classes="mx-auto">
         <SectionTitle title="Experience" link-to-itself="#work-experience" />
         <p class="mb-10 max-w-2xl leading-8 text-nord-night-2 dark:text-nord-snow-0">
-          Professional roles and academic background across AI, machine learning,
-          vision-and-language, robotics, and applied algorithmic systems.
+          Professional and academic experience in LLM agents, reinforcement learning,
+          vision-language models, robotics, and applied algorithms.
         </p>
 
         <div class="space-y-5">
@@ -32,9 +32,9 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                 <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Engineer / Researcher</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                I currently work on a vision-language foundation model for semantic understanding
-                of indoor environments, as well as LLM agent systems. Previously, I worked on
-                LLM agents in simulated environments and multi-agent reinforcement learning.
+                At Preferred Networks, I have worked on LLM agent systems (including agents
+                in simulated environments), multi-agent reinforcement learning, and a
+                vision-language foundation model for semantic understanding of indoor environments.
               </p>
             </div>
           </article>
