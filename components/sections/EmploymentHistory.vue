@@ -36,8 +36,8 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                 self-improvement of LLM agents in game simulation, multi-agent reinforcement learning,
                 domain-specific corpus construction for LLM pretraining, and vision-language model
                 development for semantic understanding of indoor environments.
-                For the game simulation project, I also coordinated a small R&amp;D team, facilitated
-                discussions, communicated with the client, and presented interim and final results.
+                I have also coordinated a small R&amp;D team, facilitated discussions,
+                handled client communication, and presented interim and final results.
               </p>
             </div>
           </article>
