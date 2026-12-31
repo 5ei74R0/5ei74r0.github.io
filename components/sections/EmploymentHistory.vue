@@ -29,11 +29,14 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                     Preferred Networks, Inc.
                   </NuxtLink>
                 </h3>
-                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Research Engineer</p>
+                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Engineer / Researcher</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                Current research engineering role at Preferred Networks, focusing on
-                LLM-agent systems and vision-language model (VLM) development for applied AI workflows.
+                My current work focuses on LLM agents in simulated environments, multi-agent
+                reinforcement learning, and vision-language models (VLMs) for robotics.
+                I also contribute to <NuxtLink to="https://www.preferred.jp/ja/news/1731"
+                  class="underline decoration-nord-aurora-0 underline-offset-4 transition-colors hover:text-nord-aurora-0 dark:decoration-nord-aurora-3 dark:hover:text-nord-aurora-3">PLaMo-SemGround</NuxtLink>,
+                a foundation model for semantic understanding of indoor environments under GENIAC.
               </p>
             </div>
           </article>
@@ -85,7 +88,7 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                 <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Software Engineering Intern</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                Contributed to a development team focused on algorithmic solutions.
+                Contributed to the development of algorithms for complex scheduling problems.
               </p>
             </div>
           </article>
