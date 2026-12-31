@@ -19,7 +19,7 @@ const peerReviewedPublications = [
     ],
     detail: '28th International Conference on Pattern Recognition, 409-424',
     paper: 'https://doi.org/10.1007/978-3-032-31654-7_28',
-    link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:Y0pCki6q_DkC',
+    scholar: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:Y0pCki6q_DkC',
   },
   {
     year: '2026',
@@ -36,7 +36,7 @@ const peerReviewedPublications = [
     ],
     detail: 'Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR Findings)',
     paper: 'https://arxiv.org/abs/2603.05446',
-    link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:Tyk-4Ss8FVUC',
+    scholar: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:Tyk-4Ss8FVUC',
   },
   {
     year: '2026',
@@ -51,7 +51,7 @@ const peerReviewedPublications = [
     ],
     detail: 'Proceedings of the AAAI Conference on Artificial Intelligence 40(6), 4708-4716',
     paper: 'https://doi.org/10.1609/aaai.v40i6.42472',
-    link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:zYLM7Y9cAGgC',
+    scholar: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:zYLM7Y9cAGgC',
   },
   {
     year: '2025',
@@ -66,12 +66,12 @@ const peerReviewedPublications = [
     ],
     detail: 'Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, 8680-8696',
     paper: 'https://aclanthology.org/2025.emnlp-main.438/',
-    link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:UeHWp8X0CEIC',
+    scholar: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:UeHWp8X0CEIC',
   },
   {
     year: '2024',
     venue: 'ECCV 2024',
-    title: 'Layer-wise Relevance Propagation with Conservation Property for ResNet',
+    title: 'Layer-Wise Relevance Propagation with Conservation Property for ResNet',
     authors: [
       { name: 'S. Otsuki', self: true },
       { name: 'T. Iida' },
@@ -79,10 +79,13 @@ const peerReviewedPublications = [
       { name: 'T. Hirakawa' },
       { name: 'T. Yamashita' },
       { name: 'H. Fujiyoshi' },
-      { name: 'H. Kataoka' },
+      { name: 'K. Sugiura' },
     ],
     detail: 'European Conference on Computer Vision, 349-364',
-    link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:2osOgNQ5qMEC',
+    paper: 'https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05997.pdf',
+    project: 'https://5ei74r0.github.io/lrp-for-resnet.page/',
+    code: 'https://github.com/keio-smilab24/LRP-for-ResNet',
+    scholar: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:2osOgNQ5qMEC',
   },
   {
     year: '2024',
@@ -95,8 +98,10 @@ const peerReviewedPublications = [
       { name: 'S. Otsuki', self: true },
       { name: 'K. Sugiura' },
     ],
-    detail: '8th Annual Conference on Robot Learning',
-    link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:9yKSN-GCB0IC',
+    detail: '8th Annual Conference on Robot Learning, PMLR 270, 3242-3263 (2025)',
+    paper: 'https://proceedings.mlr.press/v270/goko25a.html',
+    code: 'https://github.com/keio-smilab24/contrastive-lambda-repformer',
+    scholar: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:9yKSN-GCB0IC',
   },
   {
     year: '2023',
@@ -108,24 +113,27 @@ const peerReviewedPublications = [
       { name: 'K. Sugiura' },
     ],
     detail: 'IEEE/RSJ International Conference on Intelligent Robots and Systems',
-    link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:u-x6o8ySG0sC',
+    paper: 'https://arxiv.org/abs/2307.05942',
+    scholar: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:u-x6o8ySG0sC',
   },
   {
     year: '2022',
     venue: 'ICASSP 2022',
     title: 'Shared Transformer Encoder with Mask-Based 3D Model Estimation for Container Mass Estimation',
     authors: [
-      { name: 'T. Matsubara' },
-      { name: 'S. Otsuki', self: true },
-      { name: 'Y. Wada' },
+      { name: 'T. Matsubara', equalContribution: true },
+      { name: 'S. Otsuki', self: true, equalContribution: true },
+      { name: 'Y. Wada', equalContribution: true },
       { name: 'H. Matsuo' },
       { name: 'T. Komatsu' },
       { name: 'Y. Iioka' },
       { name: 'K. Sugiura' },
       { name: 'H. Saito' },
     ],
-    detail: 'IEEE International Conference on Acoustics, Speech and Signal Processing Workshops',
-    link: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:u5HHmVD_uO8C',
+    detail: 'IEEE International Conference on Acoustics, Speech and Signal Processing (Grand Challenge), 9142-9146',
+    paper: 'https://doi.org/10.1109/ICASSP43922.2022.9747110',
+    code: 'https://github.com/YuigaWada/CORSMAL2021',
+    scholar: 'https://scholar.google.co.jp/citations?view_op=view_citation&hl=en&user=koZVTJ4AAAAJ&citation_for_view=koZVTJ4AAAAJ:u5HHmVD_uO8C',
   },
 ];
 
@@ -171,19 +179,26 @@ const preprints = [];
             <div>
               <NuxtLink
                 class="text-lg font-semibold text-nord-night-0 underline decoration-nord-aurora-0 underline-offset-4 transition-colors hover:text-nord-aurora-0 dark:text-nord-snow-2 dark:decoration-nord-aurora-3 dark:hover:text-nord-aurora-3"
-                :to="publication.link">
+                :to="publication.paper">
                 {{ publication.title }}
               </NuxtLink>
               <p class="mt-3 text-sm leading-6 text-nord-night-2 dark:text-nord-snow-0">
                 <template v-for="(author, index) in publication.authors" :key="author.name">
                   <span v-if="index > 0">{{ index === publication.authors.length - 1 ? ', and ' : ', ' }}</span>
-                  <span :class="author.self ? 'font-semibold underline decoration-nord-night-2/50 underline-offset-2 dark:decoration-nord-snow-0/60' : ''">{{ author.name }}</span>
+                  <span :class="author.self ? 'font-semibold underline decoration-nord-night-2/50 underline-offset-2 dark:decoration-nord-snow-0/60' : ''">{{ author.name }}<sup v-if="author.equalContribution" aria-label="equal contribution">†</sup></span>
                 </template>
+                <span v-if="publication.authors.some(author => author.equalContribution)" class="ml-2 text-xs">† Equal contribution</span>
               </p>
               <p class="mt-1 text-sm leading-6 text-nord-night-2 dark:text-nord-snow-0">
                 {{ publication.detail }}
-                <NuxtLink v-if="publication.paper" :to="publication.paper" class="ml-2 underline underline-offset-4">
-                  {{ publication.paper.includes('arxiv.org') ? 'arXiv' : 'Paper' }}
+                <NuxtLink v-if="publication.project" :to="publication.project" class="ml-2 underline underline-offset-4">
+                  Project page
+                </NuxtLink>
+                <NuxtLink v-if="publication.code" :to="publication.code" class="ml-2 underline underline-offset-4">
+                  Code
+                </NuxtLink>
+                <NuxtLink :to="publication.scholar" class="ml-2 underline underline-offset-4">
+                  Scholar
                 </NuxtLink>
               </p>
             </div>

@@ -15,8 +15,8 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
       <WriteField additional-classes="mx-auto">
         <SectionTitle title="Experience" link-to-itself="#work-experience" />
         <p class="mb-10 max-w-2xl leading-8 text-nord-night-2 dark:text-nord-snow-0">
-          Professional roles and academic background across AI, machine learning,
-          vision-and-language, robotics, and applied algorithmic systems.
+          Professional experience in LLM agent systems, reinforcement learning,
+          vision-language models, and algorithm development.
         </p>
 
         <div class="space-y-5">
@@ -29,11 +29,17 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                     Preferred Networks, Inc.
                   </NuxtLink>
                 </h3>
-                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Research Engineer</p>
+                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Engineer / Researcher</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                Current research engineering role at Preferred Networks, focusing on
-                LLM-agent systems and vision-language model (VLM) development for applied AI workflows.
+                Worked on a range of R&amp;D projects, including
+                self-improvement of LLM agents in game simulation, multi-agent reinforcement learning,
+                domain-specific corpus construction for LLM pretraining, and vision-language model
+                development for semantic understanding of indoor environments.
+              </p>
+              <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
+                Coordinated a small R&amp;D team, facilitated discussions,
+                handled client communication, and presented interim and final results.
               </p>
             </div>
           </article>
@@ -47,11 +53,10 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                     Preferred Networks, Inc.
                   </NuxtLink>
                 </h3>
-                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Research Internship / Part-Time Engineer</p>
+                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Research Intern / Part-time Engineer</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                Worked on development of training methods for Large Language Models,
-                then continued the research project as a part-time engineer.
+                Conducted research on training methods for large language models in collaboration with researchers.
               </p>
             </div>
           </article>
@@ -65,10 +70,10 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                     Nissan Motor Co., Ltd.
                   </NuxtLink>
                 </h3>
-                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Internship, AI/ML</p>
+                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Research Intern</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                Worked on video object detection and classification.
+                Worked on video object detection and classification, from model development to system demonstration.
               </p>
             </div>
           </article>
@@ -85,7 +90,7 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                 <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Software Engineering Intern</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                Contributed to a development team focused on algorithmic solutions.
+                Contributed to the development of algorithms for complex scheduling problems.
               </p>
             </div>
           </article>

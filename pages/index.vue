@@ -34,28 +34,27 @@ import NavBarDummy from '~/components/dummy/NavBarDummy.vue';
 
             <div class="min-w-0">
               <p class="text-sm font-semibold text-nord-aurora-0 dark:text-nord-aurora-3">
-                Research Engineer, Preferred Networks
+                Engineer / Researcher, Preferred Networks
               </p>
               <h1 class="mt-4 text-4xl font-semibold leading-tight text-nord-night-0 dark:text-nord-snow-2 sm:text-5xl md:text-6xl">
                 Seitaro OTSUKI
               </h1>
               <p class="mt-6 max-w-3xl text-lg leading-8 text-nord-night-2 dark:text-nord-snow-0">
-                Research engineer working at the intersection of AI, machine learning,
-                vision-and-language, and robotics. This portfolio summarizes selected
-                publications, professional experience, implementation projects, and technical writing.
+                Engineer / researcher working on AI agents, multimodal learning, and robotics.
+                Interested in how agents perceive, reason about, and interact with complex environments.
               </p>
 
               <div class="mt-8 flex flex-wrap gap-2 text-sm text-nord-night-1 dark:text-nord-snow-1">
-                <span class="rounded-md border border-nord-snow-0 bg-nord-snow-2/80 px-3 py-2 dark:border-nord-night-2 dark:bg-nord-night-0/70">AI / Machine Learning</span>
+                <span class="rounded-md border border-nord-snow-0 bg-nord-snow-2/80 px-3 py-2 dark:border-nord-night-2 dark:bg-nord-night-0/70">LLM Agents</span>
                 <span class="rounded-md border border-nord-snow-0 bg-nord-snow-2/80 px-3 py-2 dark:border-nord-night-2 dark:bg-nord-night-0/70">Vision and Language</span>
                 <span class="rounded-md border border-nord-snow-0 bg-nord-snow-2/80 px-3 py-2 dark:border-nord-night-2 dark:bg-nord-night-0/70">Robotics</span>
-                <span class="rounded-md border border-nord-snow-0 bg-nord-snow-2/80 px-3 py-2 dark:border-nord-night-2 dark:bg-nord-night-0/70">LLM Evaluation</span>
+                <span class="rounded-md border border-nord-snow-0 bg-nord-snow-2/80 px-3 py-2 dark:border-nord-night-2 dark:bg-nord-night-0/70">Reinforcement Learning</span>
               </div>
 
               <dl class="mt-8 grid max-w-3xl gap-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
                 <div class="border-t border-nord-night-0/20 pt-3 dark:border-nord-snow-2/20">
                   <dt class="text-nord-night-2 dark:text-nord-snow-0">Current Role</dt>
-                  <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">Research Engineer</dd>
+                  <dd class="mt-1 font-semibold text-nord-night-0 dark:text-nord-snow-2">Engineer / Researcher</dd>
                 </div>
                 <div class="border-t border-nord-night-0/20 pt-3 dark:border-nord-snow-2/20">
                   <dt class="text-nord-night-2 dark:text-nord-snow-0">Affiliation</dt>
