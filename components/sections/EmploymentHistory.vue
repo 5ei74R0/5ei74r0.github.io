@@ -32,11 +32,9 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                 <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Engineer / Researcher</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                My current work focuses on LLM agents in simulated environments, multi-agent
-                reinforcement learning, and vision-language models (VLMs) for robotics.
-                I also contribute to <NuxtLink to="https://www.preferred.jp/ja/news/1731"
-                  class="underline decoration-nord-aurora-0 underline-offset-4 transition-colors hover:text-nord-aurora-0 dark:decoration-nord-aurora-3 dark:hover:text-nord-aurora-3">PLaMo-SemGround</NuxtLink>,
-                a foundation model for semantic understanding of indoor environments under GENIAC.
+                I currently work on a vision-language foundation model for semantic understanding
+                of indoor environments, as well as LLM agent systems. Previously, I worked on
+                LLM agents in simulated environments and multi-agent reinforcement learning.
               </p>
             </div>
           </article>
@@ -50,11 +48,10 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                     Preferred Networks, Inc.
                   </NuxtLink>
                 </h3>
-                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Research Internship / Part-Time Engineer</p>
+                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Research Intern / Part-time Engineer</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                Worked on development of training methods for Large Language Models,
-                then continued the research project as a part-time engineer.
+                Conducted research on training methods for large language models in collaboration with researchers.
               </p>
             </div>
           </article>
@@ -68,10 +65,10 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                     Nissan Motor Co., Ltd.
                   </NuxtLink>
                 </h3>
-                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Internship, AI/ML</p>
+                <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Research Intern</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                Worked on video object detection and classification.
+                Worked on video object detection and classification, from model development to system demonstration.
               </p>
             </div>
           </article>

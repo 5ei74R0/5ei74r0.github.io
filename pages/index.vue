@@ -40,9 +40,8 @@ import NavBarDummy from '~/components/dummy/NavBarDummy.vue';
                 Seitaro OTSUKI
               </h1>
               <p class="mt-6 max-w-3xl text-lg leading-8 text-nord-night-2 dark:text-nord-snow-0">
-                Engineer and researcher working on AI agents, multimodal learning, and robotics.
-                My research interests include agent learning and evaluation, vision-language
-                understanding, and the interfaces that connect agents to their environments.
+                Engineer / researcher working on AI agents, multimodal learning, and robotics.
+                Interested in how agents perceive, reason about, and interact with complex environments.
               </p>
 
               <div class="mt-8 flex flex-wrap gap-2 text-sm text-nord-night-1 dark:text-nord-snow-1">
