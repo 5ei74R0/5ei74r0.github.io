@@ -32,11 +32,13 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                 <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Engineer / Researcher</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                I have worked on a range of R&amp;D projects, including
+                Worked on a range of R&amp;D projects, including
                 self-improvement of LLM agents in game simulation, multi-agent reinforcement learning,
                 domain-specific corpus construction for LLM pretraining, and vision-language model
                 development for semantic understanding of indoor environments.
-                I have also coordinated a small R&amp;D team, facilitated discussions,
+              </p>
+              <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
+                Coordinated a small R&amp;D team, facilitated discussions,
                 handled client communication, and presented interim and final results.
               </p>
             </div>
