@@ -32,9 +32,10 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                 <p class="text-sm text-nord-night-2 dark:text-nord-snow-0">Engineer / Researcher</p>
               </div>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                At Preferred Networks, I have worked on LLM agent systems (including agents
-                in simulated environments), multi-agent reinforcement learning, and a
-                vision-language foundation model for semantic understanding of indoor environments.
+                I have worked on a range of research and development projects, including
+                self-improvement of LLM agents in game simulation, multi-agent reinforcement learning,
+                domain-specific corpus construction for LLM pretraining, and vision-language model
+                development for semantic understanding of indoor environments.
               </p>
             </div>
           </article>
