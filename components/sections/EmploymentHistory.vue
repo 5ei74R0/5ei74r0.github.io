@@ -15,8 +15,8 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
       <WriteField additional-classes="mx-auto">
         <SectionTitle title="Experience" link-to-itself="#work-experience" />
         <p class="mb-10 max-w-2xl leading-8 text-nord-night-2 dark:text-nord-snow-0">
-          Professional and academic experience in LLM agents, reinforcement learning,
-          vision-language models, robotics, and applied algorithms.
+          Professional experience in LLM agent systems, reinforcement learning,
+          vision-language models, and algorithm development.
         </p>
 
         <div class="space-y-5">
