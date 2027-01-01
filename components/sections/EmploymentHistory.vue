@@ -38,7 +38,7 @@ import SmartAnchor from '~/components/SmartAnchor.vue';
                 development for semantic understanding of indoor environments.
               </p>
               <p class="mt-3 leading-7 text-nord-night-2 dark:text-nord-snow-0">
-                Coordinated a small R&amp;D team, facilitated discussions,
+                Worked with small R&amp;D teams, facilitated discussions,
                 handled client communication, and presented interim and final results.
               </p>
             </div>
